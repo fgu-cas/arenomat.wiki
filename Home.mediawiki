@@ -1,8 +1,6 @@
 = ArénOmat  =
 je program řídící za pomoci [http://arduino.cc/ Arduina] veškeré akce v aréně. Arénomat je napsán v JavaScriptu a běží na Node.js. [http://arduino.cc/ Arduino] zajištuje komunikaci s reálným světem, na něj jsou připojena vstupní čidla a výstupy typu krmítko, otáčení stolu, …
 
-Pro účely vývoje a testování je Arénomat dostupný z veřejné sítě zde: [http://147.231.40.138/ http://147.231.40.138/] (toto nebude trvalý stav - kvůli bezpečnosti)
-
 <center>'''Podporovaným prohlížečem je aktuálně Chrome.'''</center>
 
 Program je rozdělen na tři záložky:
