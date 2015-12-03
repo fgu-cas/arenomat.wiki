@@ -18,10 +18,11 @@ Ukládání Experimentu a Session se řídí jménem definovaným v bloku **Sess
 
 [[Image:]]
 
-Volba** Export session**, vyexportuje záznam sezení z databáze do CSV souboru.
+Volba **Export session**, vyexportuje záznam sezení z databáze do CSV souboru.
 
 
-## Záložka CameraKliknutím na nadpis sekce (Zones, Frames..) se sekce sbalí nebo rozbalí. Může se hodit pro menší monitory.
+## Záložka Camera
+Kliknutím na nadpis sekce (Zones, Frames..) se sekce sbalí nebo rozbalí. Může se hodit pro menší monitory.
 
 ### Nastavení kamery 
 [[Image:]]
@@ -91,21 +92,21 @@ Obsahuje bloky pro řízení běhu programu.
 
 Nejpoužívanější konstrukcí je **If**, případně** If - else.**
 
-**If **je podmiňovací blok. Část **do **se stane, pouze je-li podmínka v **if, **pravdivá. Do části **if** jde napojit pouze proměnné, konstanty a výstupy funkcí typu <u>boolean</u> (logická hodnota - true/false).
+**If** je podmiňovací blok. Část **do** se stane, pouze je-li podmínka v **if** pravdivá. Do části **if** jde napojit pouze proměnné, konstanty a výstupy funkcí typu **boolean** (logická hodnota - true/false).
 
 [[Image:]]
 
-V tomto příkladu se spustí blok **Feeder **(krmítko) v pouze v případě, že je proměnná počítalo vyšší než 10. 
+V tomto příkladu se spustí blok **Feeder** (krmítko) v pouze v případě, že je proměnná počítalo vyšší než 10. 
 
-Blok** If-else** funguje stejně, jen přidává možnost spustit blok v případě, že podmínka není pravdivá.
-
-[[Image:]]
-
-Sekce **Control** obsahuje také bloček** Repeat.** Ten zajištuje spouštění jeho vnořeného obsahu podle nastavené časové periody.
+Blok **If-else** funguje stejně, jen přidává možnost spustit blok v případě, že podmínka není pravdivá.
 
 [[Image:]]
 
-Takovýto blok vložený do sekce **Loop **vyhodí jednu granulku z krmítka každý 20 sekund.
+Sekce **Control** obsahuje také bloček **Repeat.** Ten zajištuje spouštění jeho vnořeného obsahu podle nastavené časové periody.
+
+[[Image:]]
+
+Takovýto blok vložený do sekce **Loop** vyhodí jednu granulku z krmítka každý 20 sekund.
 
 ## Sekce Logic
 ## Sekce Input/Output
@@ -132,7 +133,8 @@ Tento blok již obsahuje zabudovaný **Repeat**, pro ochranu zvířete, vždy je
 
 Roztočí arénu <u>po</u> směru hodinových ručiček, rychlostí jedna otáčka za minutu.
 
-CW - clockwise - <u>po</u> směru hodinových ručičekCCW - counter-clockwise - <u>proti</u> směru hodinových ručiček
+CW - clockwise - <u>po</u> směru hodinových ručiček
+CCW - counter-clockwise - <u>proti</u> směru hodinových ručiček
 
 ## Sekce Sounds
 Tato sekce obsahuje bloky pro ovládání zvuku.
